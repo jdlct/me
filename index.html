@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Jayden — a student and coding enthusiast. Making stuff for the web, listening to music, hanging out on Discord.">
+  <meta name="theme-color" content="#0a0a0c">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:title" content="Jayden">
+  <meta property="og:description" content="A student and coding enthusiast. Making stuff for the web.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230a0a0c'/%3E%3Ctext x='32' y='44' font-size='36' font-family='Georgia,serif' fill='%2360a5fa' text-anchor='middle'%3EJ%3C/text%3E%3C/svg%3E">
+  <title>Jayden</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true">
+    <span class="blob blob-1"></span>
+    <span class="blob blob-2"></span>
+  </div>
+
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <header class="navbar" id="navbar">
+    <a href="#home" class="logo">Jayden<span>.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="nav">
+      <a href="#about">About</a>
+      <a href="#music">Music</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-content reveal">
+        <span class="eyebrow">Hi, I'm</span>
+        <h1>Jayden<span class="dot">.</span></h1>
+        <p class="typing">
+          <span id="typed"></span><span class="cursor">|</span>
+        </p>
+        <p class="lead">making random web stuff, listening to music nonstop, hanging out on discord.</p>
+        <div class="hero-buttons">
+          <a href="#music" class="btn btn-primary">Listen along</a>
+          <a href="https://discord.gg/q9PwaNeR" target="_blank" rel="noopener" class="btn btn-ghost">Join my Discord</a>
+        </div>
+      </div>
+      <a href="#about" class="scroll-hint" aria-label="Scroll down">
+        <span></span>
+      </a>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span>Code</span><i>✦</i><span>Music</span><i>✦</i><span>Discord</span><i>✦</i><span>Building</span><i>✦</i><span>Listening</span><i>✦</i>
+        </div>
+        <div class="marquee-group">
+          <span>Code</span><i>✦</i><span>Music</span><i>✦</i><span>Discord</span><i>✦</i><span>Building</span><i>✦</i><span>Listening</span><i>✦</i>
+        </div>
+      </div>
+    </div>
+
+    <section id="about" class="section">
+      <div class="section-head reveal">
+        <span class="eyebrow">01 — About</span>
+        <h2>About me</h2>
+      </div>
+      <div class="live-card reveal" aria-live="polite">
+        <div class="pill-avatar live-avatar">
+          <img id="pAvatar" alt="">
+          <span class="pill-dot" id="pDot"></span>
+        </div>
+        <div class="live-info">
+          <span class="live-label">Live on Discord</span>
+          <strong id="pName">Jayden</strong>
+          <span class="live-status" id="presenceStatus">Checking…</span>
+        </div>
+        <a href="https://discord.gg/q9PwaNeR" target="_blank" rel="noopener" class="btn btn-ghost live-btn">Say hi</a>
+      </div>
+      <div class="about-text reveal">
+        <p>
+          hey, i'm jayden. i'm a student and a coding enthusiast. i make stuff for the web, listen to way too much music,
+          and mostly hang out on discord. this is my little corner of the internet.
+        </p>
+      </div>
+      <div class="stats reveal">
+        <div><strong>Code</strong><span>making stuff</span></div>
+        <div><strong>Music</strong><span>on repeat</span></div>
+        <div><strong>Discord</strong><span>hanging out</span></div>
+      </div>
+    </section>
+
+    <section id="music" class="section">
+      <div class="section-head reveal">
+        <span class="eyebrow">02 — Music</span>
+        <h2>On repeat</h2>
+        <p class="section-sub">stuff i keep playing.</p>
+      </div>
+      <div class="spotify-wrap spotify-track reveal">
+        <iframe
+          src="https://open.spotify.com/embed/track/5gdvE6B5GwNSNfnlMydAdI?utm_source=generator&amp;theme=0"
+          width="100%"
+          height="152"
+          frameborder="0"
+          allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+          loading="lazy"
+          title="Jar Of Love by Wanting"
+        ></iframe>
+      </div>
+      <div class="spotify-wrap reveal">
+        <iframe
+          src="https://open.spotify.com/embed/playlist/3qzz4UKXXzNwLXBnRs9bCF?utm_source=generator&amp;theme=0"
+          width="100%"
+          height="380"
+          frameborder="0"
+          allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+          loading="lazy"
+          title="Spotify playlist"
+        ></iframe>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="contact-box reveal">
+        <span class="eyebrow">03 — Contact</span>
+        <h2>say hi.</h2>
+        <p>easiest way to reach me is discord. come chill, chat, or send me music.</p>
+        <div class="email-row">
+          <a href="https://discord.gg/q9PwaNeR" target="_blank" rel="noopener" class="btn btn-primary btn-lg">Join my Discord</a>
+          <a href="https://discord.com/servers/owo-town-1517873528190402794" target="_blank" rel="noopener" class="btn btn-ghost btn-lg">OwO Town</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <nav class="footer-links" aria-label="Footer">
+      <a href="https://discord.gg/q9PwaNeR" target="_blank" rel="noopener">Discord</a>
+      <a href="https://discord.com/servers/owo-town-1517873528190402794" target="_blank" rel="noopener">OwO Town</a>
+    </nav>
+    <p>&copy; <span id="year"></span> jayden</p>
+  </footer>
+
+  <button type="button" class="to-top" id="toTop" aria-label="Back to top">↑</button>
+
+  <script src="presence.js"></script>
+  <script src="script.js"></script>
+  <script src="interactions.js"></script>
+  <script src="effects.js"></script>
+</body>
+</html>
