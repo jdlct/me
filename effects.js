@@ -28,6 +28,23 @@ window.addEventListener(
 );
 
 if (!reduceMotion && canHover) {
+  const monitor = document.getElementById("monitor");
+  const monitorWrap = document.getElementById("monitorWrap");
+
+  if (monitor && monitorWrap) {
+    monitorWrap.addEventListener("pointermove", (e) => {
+      const r = monitorWrap.getBoundingClientRect();
+      const x = (e.clientX - r.left) / r.width - 0.5;
+      const y = (e.clientY - r.top) / r.height - 0.5;
+      monitor.style.setProperty("--ry", `${(x * 14).toFixed(2)}deg`);
+      monitor.style.setProperty("--rx", `${(6 - y * 12).toFixed(2)}deg`);
+    });
+    monitorWrap.addEventListener("pointerleave", () => {
+      monitor.style.setProperty("--rx", "6deg");
+      monitor.style.setProperty("--ry", "0deg");
+    });
+  }
+
   document.querySelectorAll(".stats > div, .contact-box").forEach((el) => {
     el.classList.add("spotlight");
     el.addEventListener("pointermove", (e) => {
